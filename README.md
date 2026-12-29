@@ -1,46 +1,77 @@
-<h1 align="center">Hi, I'm Eric Man👋.</h1>
+# Hi, I'm Eric Man 👋
 
 <div align="center">
-  
-[![General Badge](https://img.shields.io/badge/-LinkedIn-blue?style=flat-square&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/man-eric-2aa13b159)](https://www.linkedin.com/in/man-eric-2aa13b159)
-[![General Badge](https://img.shields.io/badge/youzai0427@gmail.com-0c97fa?style=flat-square&logo=gmail&logoColor=FFFFFF&labelColor=3A3B3C&color=3A3B3C)](https://mail.google.com/mail/?view=cm&fs=1&to=youzai0427@gmail.com)
-[![Website](https://img.shields.io/badge/-ericman.dev-000?style=flat-square&logo=netlify&logoColor=white)](https://ericman.dev)
+
+**Full-Stack Developer | Backend Development | Software Engineering**
+
+I build ideas into real-world products.
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/man-eric-2aa13b159)
+[![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:youzai0427@gmail.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-ericman.dev-000000?style=flat-square&logo=vercel&logoColor=white)](https://ericman.dev)
 
 </div>
-<picture>
-  <img src="https://readme-typing-svg.demolab.com?font=Consolas&weight=435&size=22&pause=1000&width=435&lines=Idea+Build+Enjoy%F0%9F%8E%89;Time+to+fix+bug!" />
-</picture>
 
-### 📚 Learning  
-![Backend Development](https://img.shields.io/badge/-Backend%20Development-43853d?style=flat-square&logo=node.js&logoColor=white)
-![MongoDB](https://img.shields.io/badge/-MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![Redis](https://img.shields.io/badge/-Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
-![Web Development](https://img.shields.io/badge/-Web%20Development-000000?style=flat-square&logo=google-chrome&logoColor=white)
+## 👨‍💻 About Me
 
-#### Mobile apps, Web Development, Full Stack Development
+I'm a self-taught software developer from Malaysia who enjoys building practical software and understanding how systems work behind the scenes.
 
-<h2 align="center">🛠️ Languages & Tools</h2>
-<p>
-  <img alt="html5" src="https://img.shields.io/badge/-HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" />
-  <img alt="CSS" src="https://img.shields.io/badge/-CSS-870cfa?style=flat-square&logo=CSS&logoColor=white" />
-  <img alt="TailwindCSS" src="https://img.shields.io/badge/-TailwindCSS-1DC0CD?style=flat-square&logo=tailwindcss&logoColor=white" />
-  <img alt="Javascript" src="https://img.shields.io/badge/-Javascript-f7df1c?style=flat-square&logo=Javascript&logoColor=black" />
-  <img alt="TypeScript" src="https://img.shields.io/badge/-TypeScript-007ACC?style=flat-square&logo=typescript&logoColor=white" />
-    <img alt="Nextjs" src="https://img.shields.io/badge/-NextJS-black?style=flat-square&logo=vercel&logoColor=white" />
-  <img alt="React" src="https://img.shields.io/badge/-React-45b8d8?style=flat-square&logo=react&logoColor=white" />
-  <img alt="Nodejs" src="https://img.shields.io/badge/-Nodejs-43853d?style=flat-square&logo=Node.js&logoColor=white" />
-  <img alt="Flutter" src="https://img.shields.io/badge/-Flutter-45b8d8?style=flat-square&logo=Flutter&logoColor=white" />
-  <img alt="Dart" src="https://img.shields.io/badge/-Dart-1DC0CD?style=flat-square&logo=Dart&logoColor=white" />
-  <img alt="Webpack" src="https://img.shields.io/badge/-Webpack-8DD6F9?style=flat-square&logo=webpack&logoColor=white" />
-  <img alt="Sass" src="https://img.shields.io/badge/-Sass-CC6699?style=flat-square&logo=sass&logoColor=white" />
-  <img alt="git" src="https://img.shields.io/badge/-Git-F05032?style=flat-square&logo=git&logoColor=white" />
-  <img alt="github" src="https://img.shields.io/badge/-Github-black?style=flat-square&logo=github&logoColor=white" />
-  <img alt="figma" src="https://img.shields.io/badge/-Figma-grey?style=flat-square&logo=Figma&logoColor=white" />
-  <img alt="npm" src="https://img.shields.io/badge/-NPM-CB3837?style=flat-square&logo=npm&logoColor=white" />
-  <img alt="Vscode" src="https://custom-icon-badges.demolab.com/badge/Visual%20Studio%20Code-0078d7.svg?logo=vsc&logoColor=white)" />
-  </p>
+My main focus is Full-Stack Development, with a growing interest in Backend Engineering, Database Design, and Software Architecture.
 
-<h2 align="center">🚀 Featured Projects</h2>
+- 🔭 Currently building Planie, an AI-powered project planning application.
+- 🌱 Improving my knowledge of backend engineering, system design, and database architecture.
+- 💻 Interested in scalable applications, API design, and software architecture.
+
+## 📚 Currently Learning
+
+![Backend Engineering](https://img.shields.io/badge/Backend-Engineering-43853d?style=flat-square)
+![System Design](https://img.shields.io/badge/System-Design-00599C?style=flat-square)
+![Database Design](https://img.shields.io/badge/Database-Design-336791?style=flat-square)
+![Software Architecture](https://img.shields.io/badge/Software-Architecture-6C3483?style=flat-square)
+![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white)
+
+## 🛠️ Languages & Technologies
+
+### Frontend
+
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+
+### Backend
+
+![Node.js](https://img.shields.io/badge/Node.js-43853D?style=flat-square&logo=node.js&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
+![Hono](https://img.shields.io/badge/Hono-E36002?style=flat-square&logo=hono&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
+![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white)
+
+### Database & ORM
+
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-07405E?style=flat-square&logo=sqlite&logoColor=white)
+![Drizzle ORM](https://img.shields.io/badge/Drizzle_ORM-C5F74F?style=flat-square&logo=drizzle&logoColor=black)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+
+### Mobile Development
+
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white)
+
+### Tools & Platforms
+
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
+![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white)
+
+## 🚀 Featured Projects
 
 [![Readme Card](https://github-readme-stats-mman7.vercel.app/api/pin/?username=Mman7&show_owner=true&repo=Planie)](https://github.com/Mman7/Planie)
 [![Readme Card](https://github-readme-stats-mman7.vercel.app/api/pin/?username=Mman7&show_owner=true&repo=mini-ecommerce)](https://github.com/Mman7/mini-ecommerce)
@@ -49,11 +80,20 @@
 [![Readme Card](https://github-readme-stats-mman7.vercel.app/api/pin/?username=Mman7&show_owner=true&repo=programmer-quiz)](https://github.com/Mman7/programmer-quiz)
 [![Readme Card](https://github-readme-stats-mman7.vercel.app/api/pin/?username=Mman7&show_owner=true&repo=pokemon_index)](https://github.com/Mman7/pokemon_index)
 
-</br>
+## 📊 GitHub Statistics
 
-<h2 align="center">Tracking</h2>
-  <a href="https://github.com/Mman7/convoychat">
-    <img height=200 align="center" src="https://github-readme-stats-mman7.vercel.app/api/top-langs?username=Mman7&display_format=wakatime&layout=compact&langs_count=8&card_width=320&hide=c,cmake,c%2B%2B,swift,kotlin,objective-c" />
-  </a>
-</br>
+<div align="center">
 
+<a href="https://github.com/Mman7">
+  <img height="180" src="https://github-readme-stats-mman7.vercel.app/api/top-langs/?username=Mman7&layout=compact&langs_count=8&hide_border=true&theme=transparent&hide=c,cmake,c%2B%2B,swift,kotlin,objective-c" />
+</a>
+
+</div>
+
+---
+
+<div align="center">
+
+**Learn. Build. Improve. Repeat.**
+
+</div>
