@@ -85,7 +85,7 @@ My main focus is Full-Stack Development, with a growing interest in Backend Engi
 <div align="center">
 
 <a href="https://github.com/Mman7">
-  <img height="180" src="https://github-readme-stats-mman7.vercel.app/api/top-langs/?username=Mman7&layout=compact&langs_count=8&hide_border=true&theme=transparent&hide=c,cmake,c%2B%2B,swift,kotlin,objective-c" />
+  <img height="180" src="https://github-readme-stats-mman7.vercel.app/api/top-langs/?username=Mman7&layout=compact&langs_count=8&hide_border=true&hide=c,cmake,c%2B%2B,swift,kotlin,objective-c" />
 </a>
 
 </div>
