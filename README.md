@@ -62,6 +62,13 @@ My main focus is Full-Stack Development, with a growing interest in Backend Engi
 ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
 ![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white)
 
+### Cloud & Backend Services
+
+![Firebase](https://img.shields.io/badge/Firebase-DD2C00?style=flat-square&logo=firebase&logoColor=white)
+![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white)
+![Cloudflare Workers](https://img.shields.io/badge/Workers-F38020?style=flat-square&logo=cloudflareworkers&logoColor=white)
+![Cloudflare D1](https://img.shields.io/badge/Cloudflare_D1-F38020?style=flat-square&logo=cloudflare&logoColor=white)
+
 ### Tools & Platforms
 
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
@@ -69,7 +76,6 @@ My main focus is Full-Stack Development, with a growing interest in Backend Engi
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
 ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
-![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white)
 
 ## 🚀 Featured Projects
 
@@ -85,7 +91,7 @@ My main focus is Full-Stack Development, with a growing interest in Backend Engi
 <div align="left">
 
 <a href="https://github.com/Mman7">
-  <img height="180" src="https://github-readme-stats-mman7.vercel.app/api/top-langs/?username=Mman7&layout=compact&langs_count=8&hide_border=true&hide=c,cmake,c%2B%2B,swift,kotlin,objective-c" />
+  <img height="180" src="https://github-readme-stats-mman7.vercel.app/api/top-langs/?username=Mman7&layout=compact&langs_count=8&hide_border=true&hide=c,cmake,c%2B%2B,swift,kotlin,objective-c&theme=default&bg_color=ffffff&title_color=24292f&text_color=24292f" />
 </a>
 
 </div>
